@@ -1,0 +1,13 @@
+.DS_Store
+.idea/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+node_modules/
+docker/mysql-data/
